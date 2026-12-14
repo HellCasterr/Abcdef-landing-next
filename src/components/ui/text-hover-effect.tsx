@@ -60,6 +60,7 @@ export const TextHoverEffect = ({
 
         <motion.radialGradient
           id="revealMask"
+          initial={{ cx: "50%", cy: "50%" }}
           gradientUnits="userSpaceOnUse"
           r="20%"
           animate={maskPosition}

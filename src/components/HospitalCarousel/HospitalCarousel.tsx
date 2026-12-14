@@ -25,12 +25,12 @@ export default function HospitalCarousel() {
     <div className=" relative">
       <div className="absolute opacity-40 mix-blend-color-dodge pointer-events-none ">
         <div className="absolute -translate-y-[20%] translate-x-[90%] size-[18.85rem] lg:size-[68.85rem]">
-          <img className="w-full rotate-[180deg] opacity-100" src="/gradient.png" width={942} height={942} alt="" />
+          <img loading="lazy" decoding="async" className="w-full rotate-[180deg] opacity-100" src="/gradient.png" width={942} height={942} alt="" />
         </div>
       </div>
       <div className="absolute opacity-60 mix-blend-color-dodge pointer-events-none">
         <div className="absolute translate-y-[20%] -translate-x-[60%] size-[18.85rem] lg:size-[68.85rem]">
-          <img className="w-full rotate-[100deg] opacity-100" src="/gradient.png" width={942} height={942} alt="" />
+          <img loading="lazy" decoding="async" className="w-full rotate-[100deg] opacity-100" src="/gradient.png" width={942} height={942} alt="" />
         </div>
       </div>
       <h2 id="clients" className="mt-36 mb-10 z-10 text-center text-3xl sm:text-5xl font-medium tracking-tighter text-black dark:text-white">
@@ -53,12 +53,13 @@ export default function HospitalCarousel() {
           <CarouselContent >
             {hospitals.map((hospital) => (
               <CarouselItem key={hospital.id} className="w-full ">
-                <Card className=" h-full bg-[url('/gradient8.png')]  bg-cover bg-no-repeat bg-center  bg-opacity-100 backdrop:blur-sm  border-none rounded-lg shadow-none "
+                <Card className=" h-full panel-surface  bg-cover bg-no-repeat bg-center  bg-opacity-100 backdrop:blur-sm  border-none rounded-lg shadow-none "
                 
                 >
                   <CardContent className="flex flex-col md:flex-row items-stretch rounded-lg p-8  sticky   overflow-hidden">
                     <div className="w-full md:w-1/2 h-64 md:h-80">
                       <img
+                        loading="lazy" decoding="async"
                         src={hospital.img}
                         alt={hospital.name}
                         className="w-full h-full object-cover rounded-lg"
@@ -72,8 +73,8 @@ export default function HospitalCarousel() {
                         <h3 className="text-2xl md:text-3xl font-bold mb-4">{hospital.name}</h3>
                         <p className="text-sm md:text-base text-gray-300 mb-6">{hospital.description}</p>
                       </div>
-                      <Button variant="outline" className="self-start">
-                        Learn More
+                      <Button asChild variant="outline" className="self-start">
+                        <a href="/onboards">View hospitals</a>
                       </Button>
                     </div>
                   </CardContent>

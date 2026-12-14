@@ -3,7 +3,7 @@ import localFont from "next/font/local";
 import "./globals.css";
 import { ThemeProvider } from "@/components/theme-provider"
 import { Toaster } from "@/components/ui/toaster"
-import { LocomotiveScrollProvider } from "@/components/LocomotiveScrollProvider"
+
 
 const geistSans = localFont({
   src: "./fonts/GeistVF.woff",
@@ -13,17 +13,19 @@ const geistSans = localFont({
 const porterSans = localFont({
   src: "./fonts/PorterSansBlock-Regular.ttf",
   variable: "--font-porter-sans",
+  preload: false,
   weight: "100 900",
 });
 const geistMono = localFont({
   src: "./fonts/GeistMonoVF.woff",
   variable: "--font-geist-mono",
+  preload: false,
   weight: "100 900",
 });
 
 export const metadata: Metadata = {
-  title: "Healers Healthcare",
-  description: "A Site Under Development for Healers Healthcare",
+  title: "Healers Healthcare | Hospital Management Software",
+  description: "Explore hospital appointment scheduling, patient records and inventory management with Healers Healthcare. Request a demonstration or ask about access.",
 };
 
 export default function RootLayout({
@@ -32,12 +34,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <head>
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.css" />
-      </head>
+    <html lang="en" suppressHydrationWarning>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} ${porterSans.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} ${porterSans.variable} antialiased ${geistSans.className}`}
       >
         <ThemeProvider
           attribute="class"
@@ -45,9 +44,7 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
-          <LocomotiveScrollProvider>
-            {children}
-          </LocomotiveScrollProvider>
+          {children}
         </ThemeProvider>
         <Toaster />
       </body>

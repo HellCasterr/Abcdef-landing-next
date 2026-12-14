@@ -23,7 +23,7 @@ const Footer = () => {
                     <MailIcon className="text-black dark:text-white"/>
                 <p className="flex items-center text-sm font-medium text-dark dark:text-white">
           
-                operations@healershealthcare.in
+                <a href="mailto:operations@healershealthcare.in">operations@healershealthcare.in</a>
 
                 
                 </p>
@@ -55,7 +55,7 @@ const Footer = () => {
                 </ScrollTo>
                 <ScrollTo to="app" >
 
-                  <li>Download App</li>
+                  <li>Mobile App</li>
                 </ScrollTo>
                 <ScrollTo to="clients" >
 
@@ -113,7 +113,7 @@ const Footer = () => {
                 </div>
                 <div>
                   <p className="text-sm text-body-color dark:text-dark-6">
-                    &copy; 2025 Healers Healthcare. All rights reserved.
+                    &copy; {new Date().getFullYear()} Healers Healthcare. All rights reserved.
                   </p>
                   <div className="text-red-600 text-sm style-none my-2 list-unstyled">
                     <Link href="/account-action">

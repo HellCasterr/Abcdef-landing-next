@@ -9,7 +9,7 @@ import NftCard from './NftCard'
 
 export default function Nft() {
   return (
-    <div className='relative min-h-screen'>
+    <div className='relative'>
       {/* Gradient decorations */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div className="absolute top-0 right-0 -translate-y-[10%] translate-x-[90%] size-[18.85rem] lg:size-[68.85rem]">
@@ -28,9 +28,9 @@ export default function Nft() {
             transition={{ duration: 0.5 }}
             className="text-center space-y-4"
           >
-            <h1 className="text-2xl md:text-3xl lg:text-4xl font-medium tracking-tight text-primary">
-              Get Your Authentication Key
-            </h1>
+            <h2 className="text-2xl md:text-3xl lg:text-4xl font-medium tracking-tight text-primary">
+              Digital medical identity
+            </h2>
             <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto">
               Browse Our Medical Card NFT
             </p>
@@ -42,7 +42,7 @@ export default function Nft() {
             transition={{ duration: 0.7, delay: 0.2 }}
             className="mt-12"
           >
-            <Card className="relative bg-[url('/gradient8.png')] bg-opacity-95 backdrop-blur-sm bg-center bg-cover overflow-hidden border-0">
+            <Card className="relative panel-surface bg-opacity-95 backdrop-blur-sm bg-center bg-cover overflow-hidden border-0">
               <div className="absolute inset-0 bg-gradient-to-r from-background/90 via-background/50 to-background/10" />
               <CardContent className="relative p-6 md:p-10">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
@@ -59,7 +59,7 @@ export default function Nft() {
                     <div className="flex flex-wrap gap-3">
                       <Badge variant="default" className="px-4 py-2 flex items-center gap-2 z-20">
                         <Shield className="size-4" />
-                        <span>HIPAA Compliant</span>
+                        <span>Medical ID</span>
                       </Badge>
                       <Badge variant="default" className="px-4 py-2 flex items-center gap-2 z-20">
                         <Key className="size-4" />
@@ -72,9 +72,10 @@ export default function Nft() {
                     </div>
 
                     <div className="flex flex-wrap gap-4">
-                      <Button variant="secondary" className="group z-20">
+                      <Button asChild variant="secondary" className="group z-20">
+                        <a href="mailto:operations@healershealthcare.in?subject=Medical%20ID">
                         Learn More
-                        <ArrowRight className="ml-2 size-4 transition-transform group-hover:translate-x-1" />
+                        <ArrowRight className="ml-2 size-4 transition-transform group-hover:translate-x-1" /></a>
                       </Button>
                       <Button 
                       rel="noopener noreferrer"
@@ -86,7 +87,7 @@ export default function Nft() {
                     </div>
                   </div>
 
-                  <div className="relative  max-w-[500px] mx-auto lg:ml-auto">
+                  <div className="relative w-full max-w-sm mx-auto lg:ml-auto">
                     <div className="absolute inset-0 bg-gradient-to-r from-background/10 via-background/5 to-transparent -translate-x-full animate-[shimmer_1s_infinite]" />
                     <div className="relative  rounded-xl overflow-hidden backdrop-blur-sm ">
                       <NftCard />

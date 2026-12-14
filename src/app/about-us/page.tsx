@@ -1,5 +1,5 @@
 import React from 'react';
-import { Users, Heart, Target, Building2, ArrowRight } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import Image from 'next/image';
 import NavigationMenuNew from '@/components/Navbar/Navbar';
 

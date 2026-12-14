@@ -1,25 +1,8 @@
 "use client"
 
-import React, { useEffect, useRef, useState } from 'react'
+import Image from "next/image"
 import { NeonGradientCard } from '../ui/neon-gradient-card'
 
-// Custom hook to detect mobile devices
-function useIsMobile() {
-  const [isMobile, setIsMobile] = useState(false)
-
-  useEffect(() => {
-    const checkIsMobile = () => {
-      setIsMobile(window.innerWidth < 768) // Adjust this breakpoint as needed
-    }
-
-    checkIsMobile()
-    window.addEventListener('resize', checkIsMobile)
-
-    return () => window.removeEventListener('resize', checkIsMobile)
-  }, [])
-
-  return isMobile
-}
 
 interface CardData {
   id: number
@@ -37,7 +20,7 @@ const cardData: CardData[] = [
     color: "text-teal-400",
     description: "Manage The Records for the Patients",
     content: "The Smart Health Records System is a web-based application that allows patients to view their health records and doctors to manage their patients' records.",
-    image: "/featurePage1.png?height=490&width=519"
+    image: "/featurePage1.png"
   },
   {
     id: 2,
@@ -53,7 +36,7 @@ const cardData: CardData[] = [
     color: "text-teal-800 dark:text-teal-400",
     description: "Get the details of the Patients",
     content: "Get the Patient's Medical History, Test Reports, Past Appointments, Prescriptions, Recovery and Much More.",
-    image: "/featurePage3.png?height=490&width=519"
+    image: "/featurePage3.png"
   },
   {
     id: 4,
@@ -61,7 +44,7 @@ const cardData: CardData[] = [
     color: "text-teal-400",
     description: "Manage the Inventory of the Hospital",
     content: "Manage the Inventory of the Hospital, Check the availability of the Medicines, Equipments, and other necessary items.",
-    image: "/featurePage4.png?height=490&width=519"
+    image: "/featurePage4.png"
   },
 ]
 
@@ -101,22 +84,22 @@ export default function FeatureCardDeck() {
   return (
     <div className='py-20 font-[Poppins] ' data-scroll-section>
       <p id="features" className="mt-16 mb-16 z-10 whitespace-pre-wrap text-center text-3xl sm:text-5xl font-medium tracking-tighter text-black dark:text-white">
-        The Features Out of the Blue
+        Hospital management features
       </p>
       <div className="max-w-7xl h-full mx-5 sm:mx-auto relative">
         <div className="absolute opacity-60 mix-blend-color-dodge pointer-events-none">
           <div className="absolute -translate-y-[10%] -translate-x-[70%] size-[18.85rem] lg:size-[68.85rem]">
-            <img className="w-full rotate-[180deg] opacity-100" src="/gradient.png" width={942} height={942} alt="" />
+            <Image className="w-full rotate-[180deg] opacity-100" src="/gradient.png" width={942} height={942} alt="" />
           </div>
         </div>
         <div className="absolute opacity-60 mix-blend-color-dodge pointer-events-none">
           <div className="absolute translate-y-[90%] -translate-x-[70%] size-[18.85rem] lg:size-[68.85rem]">
-            <img className="w-full rotate-[100deg] opacity-100" src="/gradient.png" width={942} height={942} alt="" />
+            <Image className="w-full rotate-[100deg] opacity-100" src="/gradient.png" width={942} height={942} alt="" />
           </div>
         </div>
         <div className="absolute opacity-40 mix-blend-color-dodge pointer-events-none">
           <div className="absolute translate-y-[60%] translate-x-[90%] size-[18.85rem] lg:size-[68.85rem]">
-            <img className="w-full rotate-[240deg] opacity-100" src="/gradient.png" width={942} height={942} alt="" />
+            <Image className="w-full rotate-[240deg] opacity-100" src="/gradient.png" width={942} height={942} alt="" />
           </div>
         </div>
         <div className="relative z-0">
@@ -151,7 +134,7 @@ export default function FeatureCardDeck() {
                       </a>
                     </div>
                   </div>
-                  <img className="mx-auto col-span-2 rounded-lg lg:mx-10 shadow-2xl " src={card.image} width="700" height="800" alt={`Illustration ${card.id}`} />
+                  <Image className="mx-auto col-span-2 rounded-lg lg:mx-10 shadow-2xl " src={card.image} width={700} height={435} sizes="(min-width: 1024px) 650px, 95vw" alt={card.title} />
                 </div>
                 <div className="absolute left-12 bottom-0 h-14 flex items-center text-xs font-medium text-slate-800">0{card.id}</div>
               </NeonGradientCard>

@@ -42,6 +42,7 @@ const SkeletonOne = () => {
 
       <motion.div className="h-full rounded-2xl  p-4   grid grid-cols-2 mx-auto gap-16  items-center justify-center">
         <img
+          loading="lazy" decoding="async"
           src="https://www.citizenshospitals.com/static/uploads/130789a4-764e-4ee3-88fe-68f9278452d6-1692966652977.png"
           alt="avatar"
           height="100"
@@ -228,14 +229,8 @@ const SkeletonSix = () => {
     >
 
       
-<img
-          src="/gradient2.png"
-          alt="avatar"
-          height="100"
-          width="100"
-          className="rounded-full h-10 w-10"
-        />
-        <p className="text-sm text-white"><span className="white">AI:</span> Yes, the patient has a history of asthma. </p>
+<span aria-hidden="true" className="h-10 w-10 shrink-0 rounded-full bg-gradient-to-br from-indigo-400 to-cyan-300" />
+        <p className="text-sm text-white"><span className="white">AI:</span> No allergies are listed in this example record. </p>
     </motion.div>
 
     
@@ -260,42 +255,42 @@ export default function BentoGridThirdDemo() {
       title: "Live Doctor's Availability",
       description: <span className="text-sm">Check real-time availability of specialists for consultations.</span>,
       header: <SkeletonOne />,
-      className: "md:col-span-1 bg-[url('/blurgradient8.png')] bg-center bg-cover bg-no-repeat filter shadow-lg",
+      className: "md:col-span-1 panel-surface bg-center bg-cover bg-no-repeat filter shadow-lg",
       icon: <IconTableColumn className="h-4 w-4 text-neutral-500" />,
     },
     {
       title: "Ask The AI",
       description: <span className="text-sm">Ask AI to summarize the patient data for you.</span>,
       header: <SkeletonSix />,
-      className: "md:col-span-1 bg-[url('/blurgradient8.png')] bg-center bg-cover bg-no-repeat",
+      className: "md:col-span-1 panel-surface bg-center bg-cover bg-no-repeat",
       icon: <IconBoxAlignRightFilled className="h-4 w-4 text-neutral-500" />,
     },
     {
       title: "Follow Us on Twitter",
       description: <span className="text-sm">Get the latest updates on our Twitter handle, @Healers_Healthcare</span>,
-      header: socialData ? <SkeletonThree twitterPostId={socialData.twitterPostId} /> : null,
-      className: "md:col-span-1 bg-[url('/blurgradient8.png')] bg-center  bg-cover bg-no-repeat",
+      header: socialData?.twitterPostId ? <SkeletonThree twitterPostId={socialData.twitterPostId} /> : null,
+      className: "md:col-span-1 panel-surface bg-center  bg-cover bg-no-repeat",
       icon: <IconSignature className="h-4 w-4 text-neutral-500" />,
     },
     {
       title: "For Hospitals",
       description: <span className="text-sm">Comprehensive solutions for efficient hospital management and growth.</span>,
       header: <SkeletonFour />,
-      className: "md:col-span-1 bg-[url('/blurgradient8.png')] bg-center bg-cover bg-no-repeat",
+      className: "md:col-span-1 panel-surface bg-center bg-cover bg-no-repeat",
       icon: <IconClipboardCopy className="h-4 w-4 text-neutral-500" />,
     },
     {
       title: "For Patients",
       description: <span className="text-sm">User-friendly app with rewards and convenient health record access.</span>,
       header: <SkeletonFive />,
-      className: "md:col-span-1 bg-[url('/blurgradient8.png')] bg-center bg-cover bg-no-repeat",
+      className: "md:col-span-1 panel-surface bg-center bg-cover bg-no-repeat",
       icon: <IconFileBroken className="h-4 w-4 text-neutral-500" />,
     },
     {
       title: "Follow Us on Instagram",
       description: <span className="text-sm">Stay updated with our latest posts and healthcare tips.</span>,
-      header: socialData ? <SkeletonTwo instagramPostUrl={socialData.instagramPostUrl} /> : null,
-      className: "md:col-span-1 bg-[url('/blurgradient8.png')] bg-center bg-cover bg-no-repeat",
+      header: socialData?.instagramPostUrl ? <SkeletonTwo instagramPostUrl={socialData.instagramPostUrl} /> : null,
+      className: "md:col-span-1 panel-surface bg-center bg-cover bg-no-repeat",
       icon: <IconBrandInstagram className="h-4 w-4 text-neutral-500" />,
     },
   ];
@@ -308,12 +303,12 @@ export default function BentoGridThirdDemo() {
       <div className="relative">
       <div className="absolute opacity-60 mix-blend-color-dodge pointer-events-none">
         <div className="absolute -translate-y-[10%] -translate-x-[20%] size-[18.85rem] lg:size-[68.85rem]">
-          <img className="w-full rotate-[180deg] opacity-100" src="/gradient.png" width={942} height={942} alt="" />
+          <img loading="lazy" decoding="async" className="w-full rotate-[180deg] opacity-100" src="/gradient.png" width={942} height={942} alt="" />
         </div>
       </div>
       <div className="absolute opacity-40 mix-blend-color-dodge pointer-events-none">
         <div className="absolute -translate-y-[30%] translate-x-[90%] size-[18.85rem] lg:size-[68.85rem]">
-          <img className="w-full rotate-[230deg] opacity-100" src="/gradient.png" width={942} height={942} alt="" />
+          <img loading="lazy" decoding="async" className="w-full rotate-[230deg] opacity-100" src="/gradient.png" width={942} height={942} alt="" />
         </div>
       </div>
       <BentoGrid className="max-w-6xl mx-5 sm:mx-auto mt-32 md:auto-rows-[20rem] font-[Poppins]">

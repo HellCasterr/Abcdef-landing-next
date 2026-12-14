@@ -20,11 +20,11 @@ export default function TrustedBy2() {
       <div className="absolute inset-0 bg-gradient-to-b from-black to-transparent h-80 pointer-events-none"></div>
       <div className="absolute opacity-40 mix-blend-color-dodge pointer-events-none ">
         <div className="absolute -translate-y-[10%] translate-x-[90%] size-[18.85rem] lg:size-[68.85rem]">
-          <img className="w-full rotate-[180deg] opacity-100" src="/gradient.png" width={942} height={942} alt="" />
+          <img loading="lazy" decoding="async" className="w-full rotate-[180deg] opacity-100" src="/gradient.png" width={942} height={942} alt="" />
         </div>
       </div>
-      <div className="container mx-auto px-4">
-      <p id="trustedBy" className="mt-36 mb-10 z-10  whitespace-pre-wrap text-center text-3xl sm:text-5xl font-medium tracking-tighter text-black dark:text-white ">
+      <div className="relative container mx-auto px-4">
+      <p id="trustedBy" className="mt-4 mb-10 z-10  whitespace-pre-wrap text-center text-3xl sm:text-5xl font-medium tracking-tighter text-black dark:text-white ">
           Trusted By
         </p>
        
@@ -32,6 +32,7 @@ export default function TrustedBy2() {
         {logos.map((logo) => (
             <div key={logo.id} className="relative px-4">
               <img
+                loading="lazy" decoding="async"
                 src={logo.src}
                 alt={logo.alt}
                 width={250}
@@ -41,6 +42,7 @@ export default function TrustedBy2() {
               }
               />
               {/* <Image
+                loading="lazy" decoding="async"
                 src={logo.src}
                 alt={logo.alt}
                 width={250}

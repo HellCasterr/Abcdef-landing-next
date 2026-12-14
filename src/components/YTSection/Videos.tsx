@@ -15,7 +15,7 @@ interface Video {
 const VideoCard = ({ video }: { video: Video; index: number }) => {
   return (
     <div className="mb-12" >
-      <Card data-scroll data-scroll-speed="0.2" className="bg-[url('/gradient8.png')] bg-opacity-100 backdrop:blur-sm bg-center bg-cover overflow-hidden bg-transparent shadow-lg hover:shadow-xl transition-shadow duration-300">
+      <Card data-scroll data-scroll-speed="0.2" className="panel-surface bg-opacity-100 backdrop:blur-sm bg-center bg-cover overflow-hidden bg-transparent shadow-lg hover:shadow-xl transition-shadow duration-300">
         <CardContent className="p-0 mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 h-auto md:h-[400px]">
             <div className="p-10 flex justify-center flex-col gap-5">
@@ -25,7 +25,7 @@ const VideoCard = ({ video }: { video: Video; index: number }) => {
               <h2 className="text-white/70 text-base text-justify font-sans">{video.description}</h2>
             </div>
             <div className="aspect-video self-center relative overflow-hidden lg:-translate-x-10 rounded-lg">
-              <iframe
+              <iframe loading="lazy"
                 width="100%"
                 height="100%"
                 src={`https://www.youtube.com/embed/${video.youtubeId}`}
@@ -54,6 +54,8 @@ export default function VideoComponent() {
     }
     loadVideos();
   }, []);
+
+  if (!videos.length) return null
 
   return (
     <div className='relative'>

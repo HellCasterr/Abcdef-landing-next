@@ -1,5 +1,4 @@
-/* eslint-disable @next/next/no-img-element */
-"use client"
+import Image from "next/image"
 
 // import React, { useRef, useEffect } from "react"
 // import { motion, useAnimation, useInView, useScroll, useTransform } from "framer-motion"
@@ -87,29 +86,29 @@ export default function BentoGrid2() {
     <div className="relative "  >
       <div data-scroll-section className="absolute opacity-60 mix-blend-color-dodge pointer-events-none">
         <div className="absolute -translate-y-[20%] -translate-x-[60%] size-[18.85rem] lg:size-[68.85rem]"data-scroll data-scroll-speed="0.4">
-          <img className="w-full rotate-[100deg] opacity-100" src="/gradient.png" width={942} height={942} alt="" />
+          <Image className="w-full rotate-[100deg] opacity-100" src="/gradient.png" width={942} height={942} alt="" />
         </div>
       </div>
       <div className="absolute opacity-60 mix-blend-color-dodge pointer-events-none"data-scroll data-scroll-speed="0.2">
         <div className="absolute -translate-y-[20%] translate-x-[90%] size-[18.85rem] lg:size-[68.85rem]">
-          <img className="w-full rotate-[240deg] opacity-100" src="/gradient.png" width={942} height={942} alt="" />
+          <Image className="w-full rotate-[240deg] opacity-100" src="/gradient.png" width={942} height={942} alt="" />
         </div>
       </div>
 
     <div  id="bentotwo" className="relative w-[50vh] md:w-[100vh] mx-auto p-10" >
       <div className="grid grid-cols-12 gap-3 auto-rows-fr mb-[0.75rem]">
         <div className="col-span-3"   >
-          <img src="/card1.png" alt="" className="w-full h-full object-cover hover:scale-95 transition duration-200" />
+          <Image src="/card1.png" width={606} height={952} sizes="(min-width: 1024px) 420px, (min-width: 640px) 50vw, 95vw" alt="" className="w-full h-full object-cover hover:scale-95 transition duration-200" />
         </div>
         <div className="col-span-6"   >
-          <img src="/card2.png" alt="" className="w-full h-full object-cover hover:scale-95 transition duration-200" />
+          <Image src="/card2.png" width={1284} height={952} sizes="(min-width: 1024px) 420px, (min-width: 640px) 50vw, 95vw" alt="" className="w-full h-full object-cover hover:scale-95 transition duration-200" />
         </div>
         <div className="doubleImg flex flex-col justify-between col-span-3 h-full">
           <div  >
-            <img src="/card3.1.png" alt="" className="w-full  object-cover hover:scale-95 transition duration-200" />
+            <Image src="/card3.1.png" width={606} height={444} sizes="(min-width: 1024px) 420px, (min-width: 640px) 50vw, 95vw" alt="" className="w-full  object-cover hover:scale-95 transition duration-200" />
           </div>
           <div   >
-            <img src="/card3.2.png" alt="" className="w-full  object-cover hover:scale-95 transition duration-200" />
+            <Image src="/card3.2.png" width={606} height={444} sizes="(min-width: 1024px) 420px, (min-width: 640px) 50vw, 95vw" alt="" className="w-full  object-cover hover:scale-95 transition duration-200" />
           </div>
         </div>
       </div>
@@ -120,27 +119,27 @@ export default function BentoGrid2() {
         
         
       > */}
-        <img src="/circleBento.png" alt="" className="absolute w-28 h-28 md:w-52 md:h-52 top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 " />
+        <Image src="/circleBento.png" width={789} height={789} sizes="208px" alt="" className="absolute w-28 h-28 md:w-52 md:h-52 top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 " />
         
       {/* </div> */}
 
       <div className="grid grid-cols-12 gap-3 mt-[0.75rem]  ">
         <div className="flex flex-col justify-between col-span-3">
           <div  >
-            <img src="/card4.png" alt="" className="w-full  object-cover hover:scale-95 transition duration-200" />
+            <Image src="/card4.png" width={605} height={509} sizes="(min-width: 1024px) 420px, (min-width: 640px) 50vw, 95vw" alt="" className="w-full  object-cover hover:scale-95 transition duration-200" />
           </div>
           <div >
-            <img src="/card4.1.png" alt="" className="w-full  object-cover hover:scale-95 transition duration-200" />
+            <Image src="/card4.1.png" width={605} height={379} sizes="(min-width: 1024px) 420px, (min-width: 640px) 50vw, 95vw" alt="" className="w-full  object-cover hover:scale-95 transition duration-200" />
           </div>
         </div>
         <div className="flex col-span-3"  >
-          <img src="/card5.png" alt="" className="w-full h-full object-cover hover:scale-95 transition duration-200" />
+          <Image src="/card5.png" width={610} height={952} sizes="(min-width: 1024px) 420px, (min-width: 640px) 50vw, 95vw" alt="" className="w-full h-full object-cover hover:scale-95 transition duration-200" />
         </div>
         <div className="col-span-3"  >
-          <img src="/card6.png" alt="" className="w-full h-full object-cover hover:scale-95 transition duration-200" />
+          <Image src="/card6.png" width={610} height={952} sizes="(min-width: 1024px) 420px, (min-width: 640px) 50vw, 95vw" alt="" className="w-full h-full object-cover hover:scale-95 transition duration-200" />
         </div>
         <div className="col-span-3"  >
-          <img src="/card7.png" alt="" className="w-full h-full object-cover hover:scale-95 transition duration-200" />
+          <Image src="/card7.png" width={606} height={952} sizes="(min-width: 1024px) 420px, (min-width: 640px) 50vw, 95vw" alt="" className="w-full h-full object-cover hover:scale-95 transition duration-200" />
         </div>
       </div>
     </div>

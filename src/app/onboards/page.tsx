@@ -2,7 +2,6 @@
 
 import React, { useState } from 'react';
 import { ArrowRight, Grid, List, Phone, ExternalLink, X } from 'lucide-react';
-import Image from 'next/image';
 import NavigationMenuNew from '@/components/Navbar/Navbar';
 import SearchAndFilter from './FillterSearch/SearchAndFilter';
 
